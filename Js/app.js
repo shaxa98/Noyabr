@@ -253,21 +253,21 @@
 // Sardorjon(66, 44)
 
 
-let ism ="Jasura"
+// let ism ="Sardor"
 
-console.log(ism[ism.length-1])
-console.log(ism.at(-1))
-let son = 45
-switch (son == 45) {
-    case true :
-        console.log("to'g'ri Abdulboqijon")
-        break;
+// console.log(ism[ism.length-1])
+// console.log(ism.at(-1))
+// let son = 45
+// switch (son == 45) {
+//     case true :
+//         console.log("to'g'ri Abdulboqijon")
+//         break;
 
-    default:
-        break;
-        console.log("Noto'g'ri Abdulboqijon")
-}
-// function
+//     default:
+//         break;
+//         console.log("Noto'g'ri Abdulboqijon")
+// }
+// // function
 
 function Firdavs (yosh) {
     console.log (yosh-6 + " Sinfda o'qiydi")
@@ -277,3 +277,21 @@ Firdavs(25)
 Firdavs(88)
 Firdavs(69)
 Firdavs(4)
+function JinsiniTop (ism) {
+    let Oxiri=ism[ism.length-1]
+    switch (Oxiri) {
+        case "a":
+            console.log(ism + " Bu qiz bola")
+            break
+        case "o":
+            console.log(ism + " Bu qiz bola")
+            break  
+        default: 
+        console.log( ism + " Bu o'g'il bola")  
+    }
+
+}
+JinsiniTop("Sardor")
+JinsiniTop("Sardora")
+JinsiniTop("Sardora")
+JinsiniTop("Mahliyo")
