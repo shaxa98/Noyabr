@@ -258,8 +258,8 @@ let ism ="Jasura"
 console.log(ism[ism.length-1])
 console.log(ism.at(-1))
 let son = 45
-switch (son) {
-    case (ism === 45):
+switch (son == 45) {
+    case true :
         console.log("to'g'ri Abdulboqijon")
         break;
 
@@ -267,3 +267,13 @@ switch (son) {
         break;
         console.log("Noto'g'ri Abdulboqijon")
 }
+// function
+
+function Firdavs (yosh) {
+    console.log (yosh-6 + " Sinfda o'qiydi")
+}
+Firdavs(14)
+Firdavs(25)
+Firdavs(88)
+Firdavs(69)
+Firdavs(4)
