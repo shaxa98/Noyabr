@@ -240,14 +240,30 @@
 //     break    
 // }
 
-function Sardorjon  (Son1, son2) {
-    console.log(Son1*son2)
-}
+// function Sardorjon  (Son1, son2) {
+//     console.log(Son1*son2)
+// }
 
-Sardorjon(50, 80)
-Sardorjon(55, 15)
-Sardorjon(45, 45)
-Sardorjon(56, 87)
-Sardorjon(99, 78)
-Sardorjon(77, 55)
-Sardorjon(66, 44)
+// Sardorjon(50, 80)
+// Sardorjon(55, 15)
+// Sardorjon(45, 45)
+// Sardorjon(56, 87)
+// Sardorjon(99, 78)
+// Sardorjon(77, 55)
+// Sardorjon(66, 44)
+
+
+let ism ="Jasura"
+
+console.log(ism[ism.length-1])
+console.log(ism.at(-1))
+let son = 45
+switch (son) {
+    case (ism === 45):
+        console.log("to'g'ri Abdulboqijon")
+        break;
+
+    default:
+        break;
+        console.log("Noto'g'ri Abdulboqijon")
+}
