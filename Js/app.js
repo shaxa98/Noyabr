@@ -295,3 +295,8 @@ JinsiniTop("Sardor")
 JinsiniTop("Sardora")
 JinsiniTop("Sardora")
 JinsiniTop("Mahliyo")
+
+console.log ( 15 > 13 && 45 < 34)   // && end VA 
+console.log ( 15 > 13 && 30 < 34)
+console.log ( 10 > 13 || 50 < 34)    // || or yoki
+console.log ( 15 > 13 || 50 < 34)
