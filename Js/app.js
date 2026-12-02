@@ -269,34 +269,50 @@
 // }
 // // function
 
-function Firdavs (yosh) {
-    console.log (yosh-6 + " Sinfda o'qiydi")
+// function Firdavs (yosh) {
+//     console.log (yosh-6 + " Sinfda o'qiydi")
+// }
+// Firdavs(14)
+// Firdavs(25)
+// Firdavs(88)
+// Firdavs(69)
+// Firdavs(4)
+// function JinsiniTop (ism) {
+//     let Oxiri=ism[ism.length-1]
+//     switch (Oxiri) {
+//         case "a":
+//             console.log(ism + " Bu qiz bola")
+//             break
+//         case "o":
+//             console.log(ism + " Bu qiz bola")
+//             break  
+//         default: 
+//         console.log( ism + " Bu o'g'il bola")  
+//     }
+
+// }
+// JinsiniTop("Sardor")
+// JinsiniTop("Sardora")
+// JinsiniTop("Sardora")
+// JinsiniTop("Mahliyo")
+
+// console.log ( 15 > 13 && 45 < 34)   // && end VA 
+// console.log ( 15 > 13 && 30 < 34)
+// console.log ( 10 > 13 || 50 < 34)    // || or yoki
+// console.log ( 15 > 13 || 50 < 34)
+
+function SonUyini (){
+let random = Math.floor(Math.random() * 100 + 1);
+let son = Number(prompt("Men o'ylagan sonni top!"));
+while (son !== random) {
+  if (son > random) {
+    son = Number(prompt("Pastga"));
+  } else if (son < random) {
+    son = Number(prompt("Tepaga"));
+  }
 }
-Firdavs(14)
-Firdavs(25)
-Firdavs(88)
-Firdavs(69)
-Firdavs(4)
-function JinsiniTop (ism) {
-    let Oxiri=ism[ism.length-1]
-    switch (Oxiri) {
-        case "a":
-            console.log(ism + " Bu qiz bola")
-            break
-        case "o":
-            console.log(ism + " Bu qiz bola")
-            break  
-        default: 
-        console.log( ism + " Bu o'g'il bola")  
-    }
+alert("Tabriklayman, men o'ylagan sonni topdingiz!!");
 
 }
-JinsiniTop("Sardor")
-JinsiniTop("Sardora")
-JinsiniTop("Sardora")
-JinsiniTop("Mahliyo")
 
-console.log ( 15 > 13 && 45 < 34)   // && end VA 
-console.log ( 15 > 13 && 30 < 34)
-console.log ( 10 > 13 || 50 < 34)    // || or yoki
-console.log ( 15 > 13 || 50 < 34)
+SonUyini()
