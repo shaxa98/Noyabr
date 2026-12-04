@@ -316,3 +316,8 @@ alert("Tabriklayman, men o'ylagan sonni topdingiz!!");
 }
 
 SonUyini()
+
+
+let sonlar = [12, 15, 18, 22, 68, 59, 77, 14, 75, 80, 90, 100, 15]
+
+function HammasiniQush (){}
