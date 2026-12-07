@@ -321,10 +321,33 @@
 // let sonlar = [12, 15, 18, 22, 68, 59, 77, 14, 75, 80, 90, 100, 15]
 
 // function HammasiniQush (){}
-console.log("Hozir boshlandi...");
+// console.log("Hozir boshlandi...");
 
-setTimeout(() => {
-    console.log("10 soniya o'tdi! Xabar chiqdi.");
-}, 10000); 
-console.log("Bu kod setTimeout bilan bog'liq emas, u darrov chiqadi.");
+// setTimeout(() => {
+//     console.log("10 soniya o'tdi! Xabar chiqdi.");
+// }, 10000); 
+// console.log("Bu kod setTimeout bilan bog'liq emas, u darrov chiqadi.");
+
+let ismlar = [
+    "Ali", "Vali", "Hasan", "Husan", "Olim",
+    "Aziz", "Sardor", "Jasur", "Bekzod", "Diyor",
+    
+];
+
+ismlar.forEach((ism, index) => {
+    setTimeout(() => {
+        console.log(ism);
+    }, (index + 1) * 5000);
+});
+
+function birMin(){
+
+  for(let i = 0;i <= 60; i++ ){
+    setTimeout(function() {
+  console.log(i );
+    },(i + 1) * 1000);
+}
+}
+
+birMin()
 
