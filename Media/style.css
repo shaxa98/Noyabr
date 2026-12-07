@@ -1,39 +1,52 @@
+
+@media  (max-width: 449px) {
 body {
-    background-color: rgb(255, 145, 0);
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}
+@media (min-width: 450px) and (max-width: 600px) {
+    body {
+    background-color: rgb(255, 17, 0);
     display: flex;
     justify-content: center;
     align-items: center;
 }
 h1 {
-    font-size: 10vh;
+    font-size: 45px;
+    color: blue;
 }
-@media (min-width: 440px) and (max-width: 760px) {
-    body {
-        background-color: brown;
-    }
-    h1 {
-        color:  white;
-        font-size: 15vh;
-        text-align: center;
-    }
 }
-@media (min-width: 761px) and (max-width: 910px) {
-    body {
-        background-color: rgb(28, 9, 199);
-    }
-    h1 {
-        color:  rgb(248, 0, 0);
-        font-size: 30h;
-        text-align: center;
-    }
+@media (min-width: 601px) and (max-width: 800px) {
+     body {
+    background-color: rgb(162, 0, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
-@media (min-width: 911px) and (max-width: 1024px) {
-    body {
-        background-color: rgb(22, 199, 9);
-    }
-    h1 {
-        color:  rgb(0, 12, 248);
-        font-size: 30h;
-        text-align: center;
-    }
+h1 {
+    font-size: 45px;
+    color: rgb(255, 0, 132);
+}
+
+}
+@media (min-width: 801px)  {
+     body {
+    background-color: rgb(0, 255, 123);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    font-size: 45px;
+    color: rgb(30, 0, 255);
+}
+.kubuk {
+    width: 500px;
+    height: 500px;
+    background-color: aquamarine;
+   margin-left: 2000px;
 }
