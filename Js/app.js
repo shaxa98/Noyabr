@@ -328,17 +328,6 @@
 // }, 10000); 
 // console.log("Bu kod setTimeout bilan bog'liq emas, u darrov chiqadi.");
 
-let ismlar = [
-    "Ali", "Vali", "Hasan", "Husan", "Olim",
-    "Aziz", "Sardor", "Jasur", "Bekzod", "Diyor",
-    
-];
-
-ismlar.forEach((ism, index) => {
-    setTimeout(() => {
-        console.log(ism);
-    }, (index + 1) * 5000);
-});
 
 function birMin(){
 
@@ -349,5 +338,34 @@ function birMin(){
 }
 }
 
-birMin()
+// birMin()
 
+// console.log("Salom Sardor1");
+// console.log("Salom Sardor2");
+// setTimeout(() => 
+//     {console.log("5 soniya o'tdi! Xabar chiqdi 1.");
+// }, 5000); 
+
+// setTimeout(() => 
+//     {console.log("10 soniya o'tdi! Xabar chiqdi 2.");
+// }, 10000); 
+
+// setTimeout(() => 
+//     {console.log("15 soniya o'tdi! Xabar chiqdi 3.");
+// }, 15000); 
+// console.log("Salom Sardor3");
+// console.log("Salom Sardor4");
+// console.log("Salom Sardor5");
+// let bolalar = ["Karimbek", "Elshod","Sardor","Samir","Parviz","Javoxir","Dilmurod","Polvon","Temur","Shaxruz","Bexruz"]
+
+let ismlar = [
+    "Ali", "Vali", "Hasan", "Husan", "Olim",
+    "Aziz", "Sardor", "Jasur", "Bekzod", "Diyor"];
+
+function Ismlar (){
+    ismlar.forEach((ism, index) => {
+    setTimeout(() => {
+        console.log(ism);
+    }, (index + 1) * 2000);
+});}
+Ismlar ()
