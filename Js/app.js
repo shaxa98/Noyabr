@@ -301,23 +301,30 @@
 // console.log ( 10 > 13 || 50 < 34)    // || or yoki
 // console.log ( 15 > 13 || 50 < 34)
 
-function SonUyini (){
-let random = Math.floor(Math.random() * 100 + 1);
-let son = Number(prompt("Men o'ylagan sonni top!"));
-while (son !== random) {
-  if (son > random) {
-    son = Number(prompt("Pastga"));
-  } else if (son < random) {
-    son = Number(prompt("Tepaga"));
-  }
-}
-alert("Tabriklayman, men o'ylagan sonni topdingiz!!");
+// function SonUyini (){
+// let random = Math.floor(Math.random() * 100 + 1);
+// let son = Number(prompt("Men o'ylagan sonni top!"));
+// while (son !== random) {
+//   if (son > random) {
+//     son = Number(prompt("Pastga"));
+//   } else if (son < random) {
+//     son = Number(prompt("Tepaga"));
+//   }
+// }
+// alert("Tabriklayman, men o'ylagan sonni topdingiz!!");
 
-}
+// }
 
-SonUyini()
+// SonUyini()
 
 
-let sonlar = [12, 15, 18, 22, 68, 59, 77, 14, 75, 80, 90, 100, 15]
+// let sonlar = [12, 15, 18, 22, 68, 59, 77, 14, 75, 80, 90, 100, 15]
 
-function HammasiniQush (){}
+// function HammasiniQush (){}
+console.log("Hozir boshlandi...");
+
+setTimeout(() => {
+    console.log("10 soniya o'tdi! Xabar chiqdi.");
+}, 10000); 
+console.log("Bu kod setTimeout bilan bog'liq emas, u darrov chiqadi.");
+
