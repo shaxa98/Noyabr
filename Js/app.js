@@ -329,14 +329,14 @@
 // console.log("Bu kod setTimeout bilan bog'liq emas, u darrov chiqadi.");
 
 
-function birMin(){
+// function birMin(){
 
-  for(let i = 0;i <= 60; i++ ){
-    setTimeout(function() {
-  console.log(i );
-    },(i + 1) * 1000);
-}
-}
+//   for(let i = 0;i <= 60; i++ ){
+//     setTimeout(function() {
+//   console.log(i );
+//     },(i + 1) * 1000);
+// }
+// }
 
 // birMin()
 
@@ -358,14 +358,34 @@ function birMin(){
 // console.log("Salom Sardor5");
 // let bolalar = ["Karimbek", "Elshod","Sardor","Samir","Parviz","Javoxir","Dilmurod","Polvon","Temur","Shaxruz","Bexruz"]
 
-let ismlar = [
-    "Ali", "Vali", "Hasan", "Husan", "Olim",
-    "Aziz", "Sardor", "Jasur", "Bekzod", "Diyor"];
+// let ismlar = [
+//     "Ali", "Vali", "Hasan", "Husan", "Olim",
+//     "Aziz", "Sardor", "Jasur", "Bekzod", "Diyor"];
 
-function Ismlar (){
-    ismlar.forEach((ism, index) => {
-    setTimeout(() => {
-        console.log(ism);
-    }, (index + 1) * 2000);
-});}
-Ismlar ()
+// function Ismlar (){
+//     ismlar.forEach((ism, index) => {
+//     setTimeout(() => {
+//         console.log(ism);
+//     }, (index + 1) * 2000);
+// });}
+// Ismlar ()
+
+setInterval(function() {
+	console.log("Salom");
+}, 10000);
+let son = 1;
+setInterval(() => {
+	console.log(son);
+	son++;
+}, 10000);
+
+setInterval(() => {
+	console.log(new Date().toLocaleTimeString());
+}, 1000);
+setTimeout(() => {
+	console.log("1 marta");
+}, 1000);
+setInterval(() => {
+	console.log("Ko'p marta");
+}, 1000);
+
