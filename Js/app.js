@@ -372,12 +372,12 @@
 
 setInterval(function() {
 	console.log("Salom");
-}, 10000);
+}, 1000);
 let son = 1;
 setInterval(() => {
 	console.log(son);
 	son++;
-}, 10000);
+}, 1000);
 
 setInterval(() => {
 	console.log(new Date().toLocaleTimeString());
