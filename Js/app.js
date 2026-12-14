@@ -370,22 +370,44 @@
 // });}
 // Ismlar ()
 
-setInterval(function() {
+// setInterval(function() {
+// 	console.log("Salom");
+// }, 1000);
+// let son = 1;
+// setInterval(() => {
+// 	console.log(son);
+// 	son++;
+// }, 1000);
+
+// setInterval(() => {
+// 	console.log(new Date().toLocaleTimeString());
+// }, 1000);
+// setTimeout(() => {
+// 	console.log("1 marta");
+// }, 1000);
+// setInterval(() => {
+// 	console.log("Ko'p marta");
+// }, 1000);
+
+
+let timer = setTimeout(() => {
 	console.log("Salom");
-}, 1000);
-let son = 1;
-setInterval(() => {
-	console.log(son);
+}, 5000);
+clearTimeout(timer);
+
+// let interval = setInterval(() => {
+// 	console.log("Ishlayapti");
+// }, 5000);
+// clearInterval(interval);
+
+let son = 0;
+let interval = setInterval(() => {
 	son++;
+	console.log(son);
+	if (son === 50) {
+    	clearInterval(interval);
+	}
 }, 1000);
 
-setInterval(() => {
-	console.log(new Date().toLocaleTimeString());
-}, 1000);
-setTimeout(() => {
-	console.log("1 marta");
-}, 1000);
-setInterval(() => {
-	console.log("Ko'p marta");
-}, 1000);
+
 
