@@ -15,4 +15,14 @@ function yoz(son) {
 	ekran.value += son;
 }
 
+function Sardor () {
+      let Adiz = document.getElementById("Manucher").value;
+
+      alert (Adiz)
+}
+function Sardor2 () {
+      let son = Number(Abdulboqi.value)
+        
+      alert (son * son * son)
+}
 
