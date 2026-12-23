@@ -1,0 +1,32 @@
+ body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            width: 150px;
+             border-radius: 30px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+           
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 30px auto;
+        }
+
+        td {
+            border: 2px solid black;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+        }
