@@ -22,3 +22,13 @@ nav a:hover {
 h1 {
     color: blue;
 }
+.Fon1{
+    width: 100vw;
+    height: 60vh;
+    background-color: rgb(255, 0, 13);
+}
+.Fon2{
+    width: 100vw;
+    height: 60vh;
+    background-color: blue;
+}

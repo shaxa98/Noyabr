@@ -1,1 +1,3 @@
-console.log("Sayt ishlayapti!");
+function KeyingiOyna() {
+    window.location.href = "about.html";
+}
